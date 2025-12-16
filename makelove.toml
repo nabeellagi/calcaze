@@ -1,0 +1,8 @@
+name = "calcaze"
+default_targets = ["win64", "macos"]
+build_directory = "out"
+
+love_files = [
+    "::git-ls-tree::",
+    "-*/.*",
+]
